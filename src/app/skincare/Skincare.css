@@ -1,0 +1,486 @@
+
+
+
+header {
+    background-color: #FFFFFF;
+    margin: 30px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 30px;
+    font-family: 'Catchye', sans-serif;
+    letter-spacing: 4px;
+}
+
+.tudo {
+    background-color: #F5FEFF;
+}
+
+.skin {
+    color: #64A7D6;
+}
+
+.tracos {
+    width: 50px;
+}
+
+.painel img{
+     width: 100vw;
+}
+
+.logo {
+  width: 200px;  
+}
+.atalhos {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    font-family: 'Catchye', sans-serif;
+    width: 99vw;
+    letter-spacing: 2px;
+}
+
+.atalhos p {
+    font-size: 30px;
+    margin-top: 20px;
+}
+
+.atalho img {
+    width: 250px;
+    margin-top: 100px;
+    border-radius: 100%;
+}
+
+.atalho {
+    text-align: center;
+    font-size: 20px;
+    justify-items: center;
+}
+
+.titulo {
+    font-size: 30px;
+    margin: 60px;
+}
+
+.ariana{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 100px;
+}
+
+.hidratante {
+    display: flex;
+    justify-content: space-between;
+    margin: 235px;
+    align-items: end;
+    margin-top: 100px;
+}
+
+.hidratante img {
+    width: 350px;
+}
+
+.hidratante hr {
+    width: 600px;
+    color: #C3CCD2;
+    border-width: 1px;
+    margin-bottom: 60px;
+}
+
+.texto {
+    margin-left: 100px;
+    display: flex;
+    align-items: center;
+}
+
+.texto h2 {
+    font-size: 30px;
+}
+
+#moisturizer {
+    font-size: 35px;
+    margin-bottom: 50px;
+}
+
+.texto2 {
+    margin: 140px;
+    width: 82%;
+    margin-top: -360px;
+}
+
+.tituloM, .procurados {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    align-items: center;
+    font-size: 25px;
+    padding: 30px;
+}
+
+.tituloM {
+    margin-top: 30px;
+    gap: 50px;
+    font-size: 30px;
+}
+
+.tituloM h2 {
+    color: #7479c3;
+
+}
+ 
+.procurados {
+    background-color: #CDE4FF;
+    font-size: 35px;
+}
+
+.procurados h2 {
+    margin-top: -10px;
+}
+
+.neutro {
+    display: flex;
+    margin: 30px;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.podruto1 img{
+   border-radius: 250px;
+}
+
+.podruto1, .neutroTexto {
+    width: 25vw;
+}
+
+.neutroTexto {
+    width: 42vw;
+    font-size: 25px;
+    align-items: end;
+    display: flex;
+}
+
+.neutroTexto2 {
+    margin: 170px;
+    margin-top: 50px;
+    font-size: 25px;
+    margin-right: 149px;
+}
+
+.linha{
+    border-width: 20px;
+    color: #CDE4FF;
+}
+
+.bioderma {
+    display: flex;
+    margin: 30px;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.podruto2 img{
+border-radius: 200px;
+}
+
+.podruto2, .bioTexto {
+    width: 25vw;
+}
+
+
+.bioTexto {
+     width: 42vw;
+    font-size: 25px;
+    align-items: end;
+    display: flex;
+}
+
+.bioTexto2 {
+    margin: 170px;
+    margin-top: 50px;
+    font-size: 25px;
+    margin-right: 149px;
+}
+
+
+
+.facialCleansers {
+    display: flex;
+    justify-content: space-between;
+    margin: 235px;
+    align-items: end;
+    margin-top: 100px;
+}
+
+.facialCleansers h2 {
+    margin-bottom: 60px;
+    font-size: 30px;
+}
+
+.facialCleansers img {
+    width: 410px;
+}
+
+.facialCleansers hr {
+    width: 200%;
+    color: #C3CCD2;
+    border-width: 1px;
+    margin-bottom: 100px;
+    margin-left: -450px;
+}
+
+.texto {
+    margin-left: 100px;
+    display: flex;
+    align-items: center;
+}
+
+#facialCleansers {
+    font-size: 35px;
+    margin-bottom: 50px;
+}
+
+.texto2 {
+    margin: 140px;
+    width: 82%;
+    margin-top: -360px;
+}
+
+.podrutoTexto {
+    width: 42vw;
+    font-size: 25px;
+    align-items: end;
+    display: flex;
+    text-align: justify;
+    flex-direction: column;
+}
+
+.podrutoTexto2 {
+    margin: 170px;
+    margin-top: 50px;
+    font-size: 25px;
+    margin-right: 149px;
+    text-align: justify;
+}
+
+.tituloProd {
+    margin-top: 30px;
+    gap: 50px;
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 30px;
+    color: #97C295;
+}
+
+.tituloProd h2 {
+    color: #7479c3;
+
+}
+
+
+.procuradosB {
+    background-color: #B3CDA8;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    align-items: center;
+    font-size: 25px;
+    padding: 30px;
+    
+}
+
+.procuradosB h1 {
+    font-size: 35px;
+}
+
+.procuradosC {
+    background-color: #BFC9DC;
+    display: flex;
+    width: 100%;
+    padding: 20px;
+    
+}
+
+.banila {
+    color: #5C6E90;
+}
+
+.procuradosD {
+    background-color: #B3CDA8;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    align-items: center;
+    font-size: 25px;
+    padding: 30px;
+    
+}
+
+.procuradosE {
+    background-color: #B2CA9F;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    align-items: center;
+    font-size: 25px;
+    padding: 30px;
+    
+}
+
+
+
+
+.tituloProd2 {
+    margin-top: 30px;
+    gap: 50px;
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 30px;
+    color: #617B5E;
+}
+
+
+.tituloProd3 {
+    margin-top: 30px;
+    gap: 50px;
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 30px;
+    color: #A0BA97;
+}
+
+
+
+.protetor_solar {
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    margin-right: 200px;
+    margin-left: 200px;
+    margin-bottom: 70px;
+    margin-top: 200px;
+}
+
+.protetor_solar hr{
+    width: 100%;
+    height: 3px;
+    border-width: 2px;
+    color: #73A7BC;
+}
+
+.protetor_solar p {
+    display: flex;
+    width: 3000px;
+    justify-content: center;
+    font-size: 40px;
+    color: #73A7BC;
+}
+
+.protetor {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-left: 200px;
+    margin-right: 200px;
+}
+
+.protetor h1 {
+    font-size: 30px;
+    margin-top: -70px;
+    margin-left: -80px;
+}
+
+.protetor p {
+    font-size: 25px;
+    margin-left: -80px;
+}
+
+.girl img {
+    width: 50vw;
+}
+
+.mais {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    background-color: #CDE4FF;
+    font-size: 40px;
+    margin-top: 50px;
+}
+
+.protetor1, .protetor2 {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 40px;
+}
+
+.protetor1 img, .protetor2 img, .protetor1 p, .protetor2 p {
+    width: 35vw;
+}
+
+.protetor1 p, .protetor2 p {
+    font-size: 25px;
+}
+
+.protetores {
+    margin-bottom: 100px;
+}
+
+
+
+
+
+
+
+
+
+.TalkToUs {
+    display: flex;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.TalkToUs h1{
+    font-size: 50px;
+    font-family: 'Catchye', sans-serif;
+    letter-spacing: 4px;
+}
+
+.TalkToUs h2{
+    font-size: 35px;
+}
+
+.jenni img {
+    width: 25vw;
+}
+
+.talk {
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 90%;
+}
+
+.insta {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+.insta img {
+    width: 40px;
+}
+
+.insta h2 {
+    color: #D1E1EA;
+}
+
+#whatts {
+    color: #D1E1EA;
+}
+

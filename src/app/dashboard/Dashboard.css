@@ -1,0 +1,45 @@
+.titulo {
+  font-size: 55px;
+  font-style: italic;
+  text-align: center;
+  margin: 40px 0;
+  letter-spacing: 2px;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.foto {
+  width: 300px;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 40px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.botao {
+  margin-top: 20px;
+  background: #d1c4c1;
+  color: white;
+  padding: 10px 35px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-size: 17px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: 0.2s;
+}
+
+.botao:hover {
+  background: #0c83e2;
+}

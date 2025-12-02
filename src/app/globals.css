@@ -1,0 +1,251 @@
+@import "tailwindcss";
+@font-face {
+    font-family: "Catchye";
+    src: url('/fonts/Catchye.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+.tudo2 {
+    background-color: #F5FEFF;
+}
+
+.tudo3 {
+    background-color: #FFF7F9;
+}
+
+
+
+.testou {
+    width: 81vw;
+    padding: 10vw;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.testou h1 {
+    margin-bottom: 40px;
+    font-size: 30px;
+}
+
+
+
+header {
+    margin: 30px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 30px;
+    font-family: 'Catchye', sans-serif;
+    letter-spacing: 4px;
+}
+
+.h {
+    color: #A0A0A0;
+}
+
+.tracos {
+    width: 50px;
+}
+
+.Logo {
+  width: 200px;  
+}
+
+
+.Painel img{
+    width: 100vw;
+}
+
+
+
+.SkinCare img, .Makeup img {
+    width: 450px;
+    border-radius: 240px;
+}
+
+.Makeup{
+    margin-top: 200px;
+}
+
+.Atalhos {
+    display: flex;
+    justify-content: center;
+    gap: 250px;
+    margin-top: 100px;
+    flex-wrap: wrap;
+    font-family: 'Catchye', sans-serif;
+    letter-spacing: 4px;
+}
+
+.SkinCare, .Makeup {
+    text-align: center;
+    font-size: 55px;
+}
+
+.SkinCare h2, .Makeup h2 {
+    padding: 30px;
+}
+
+.Protetor_Solar, .Hidratacao {
+    display: flex;
+    align-items: center;
+    margin: 200px;
+}
+
+.Protetor_Solar img, .Hidratacao img {
+    width: 450px;
+}
+
+.Protetor_Solar h1, .Protetor_Solar p{
+    margin-left: 150px;
+}
+
+.Hidratacao h1, .Hidratacao p{
+    margin-right: 150px;
+}
+
+.Protetor_Solar h1, .Hidratacao h1 {
+    font-size: 40px;
+}
+
+.texto {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: justify;
+    gap: 10px;
+    font-size: 25px;
+}
+
+
+.Titulo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 60px;
+    margin-top: -90px;
+    margin-bottom: 70px;
+    font-family: 'Catchye', sans-serif;
+    letter-spacing: 4px;
+}
+
+.Rosto1 img, .texto1 {
+    width: 49.5vw;
+}
+
+.Rosto2 img, .texto2 {
+    width: 49.5vw;
+    display: flex;
+}
+
+.Rosto2 {
+    justify-content: right;
+    display: flex;
+}
+
+.Pele1, .Pele2 {
+    display: flex;
+    justify-content: space-around;
+}
+
+.texto1, .texto2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: justify;
+    font-size: 25px;
+    padding: 90px;
+}
+
+.texto1 p, .texto2 p {
+    margin-top: 70px;
+}
+
+.texto1 h2, .texto2 h2{
+    font-size: 45px;
+}
+
+
+
+.TalkToUs {
+    display: flex;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.TalkToUs h1{
+    font-size: 50px;
+    font-family: 'Catchye', sans-serif;
+    letter-spacing: 4px;
+}
+
+.TalkToUs h2{
+    font-size: 35px;
+}
+
+.jenni img {
+    width: 25vw;
+}
+
+.talk {
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 90%;
+}
+
+.insta {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+.insta img {
+    width: 40px;
+}
+
+.insta h2 {
+    color: #D2D2D1;
+}
+
+#whatts {
+    color: #D2D2D1;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+    .Atalhos{
+        gap: 10px;
+    }
+    .Makeup {
+        margin-top: 0;
+    }
+
+}

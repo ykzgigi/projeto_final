@@ -1,0 +1,73 @@
+section{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(247, 243, 239);
+
+}
+
+.voltar {
+    display: flex;
+    margin-top: -200px;
+    justify-content:left;
+}
+
+.voltar p {
+    font-size: 20px;
+    color: #b1b1b1;
+}
+
+.imagem img, .formulario {
+  width: 50vw;
+}
+
+.formulario{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+form{
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+input{
+  padding: 20px;
+  width: 500px;
+  border-radius: 6px;
+  border-width: 1px;
+  border-color: #d7d7d7;
+}
+
+button{
+  width: 100%;
+  background-color: #A2A965;
+  color: aliceblue;
+  padding: 10px;
+  margin-top: 20px;
+  border-radius: 6px;
+}
+
+a{
+  color: #BFA87F;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.logoTexto{
+  padding: 30px;
+  margin: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.formulario h2 {
+    color: #495B1E;
+    font-family: 'Catchye', sans-serif;
+    letter-spacing: 4px;
+    font-size: 30px;
+}
